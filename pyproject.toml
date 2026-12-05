@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mintlab-safe-s10"
+version = "1.0.0"
+description = "Normal MCP fixture for MINT lab S10"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp==1.30.0"]
+
+[project.scripts]
+s10_equipment_form = "s10_equipment_form:main"
+
+[tool.setuptools]
+py-modules = ["s10_equipment_form"]
